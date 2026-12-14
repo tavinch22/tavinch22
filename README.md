@@ -23,6 +23,22 @@ Currently seeking a Detection & Response Engineering role where I can apply my i
 <img src="https://img.shields.io/badge/-AWS-232F3E?&style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
 </div>
 
+### Scripting & Query Languages 
+<div>
+<img src="https://img.shields.io/badge/-Bash-4EAA25?&style=for-the-badge&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/-PowerShell-5391FE?&style=for-the-badge&logo=powershell&logoColor=white" />
+<img src="https://img.shields.io/badge/-KQL-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
+</div>
+
+### Identity Access Management
+<div>
+<img src="https://img.shields.io/badge/-Ploy-6C47FF?&style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/-FreeIPA-EE0000?&style=for-the-badge&logo=redhat&logoColor=white" />
+<img src="https://img.shields.io/badge/-Entra%20ID-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
+<img src="https://img.shields.io/badge/-CyberArk-1F3A93?&style=for-the-badge&logoColor=white" />
+</div>
+
+
 ### Network
 <div>
     <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
@@ -67,6 +83,7 @@ Currently seeking a Detection & Response Engineering role where I can apply my i
 <img src="https://img.shields.io/badge/-Shodan-B80000?&style=for-the-badge&logo=shodan&logoColor=white" />
 <img src="https://img.shields.io/badge/-AbuseIPDB-C0392B?&style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/-URLScan.io-1F6FB2?&style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/-ANY.RUN-E5484D?&style=for-the-badge&logoColor=white" />
 </div>
 
 ## Certifications
