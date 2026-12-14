@@ -60,4 +60,3 @@ Currently seeking a Detection & Response Engineering role where I can apply my i
 ## Projects
 - Detection Lab
 - SOC Automation Project
-- Test Project
